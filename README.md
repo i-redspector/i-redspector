@@ -2,7 +2,7 @@
 
 **Applied AI & Full-Stack Engineer**
 
-I’m Abdullah Zulfiqar, an applied AI and full-stack engineer in Pakistan. I publish here as **i-redspector**. My work includes the Galahad inference benchmark and the M3ATRON tutoring backend.
+Applied AI and full-stack engineer in Gujranwala, Pakistan. I build document-grounded AI assistants, multi-agent workflows, and the full-stack products around them. Open to full-time remote AI and full-stack roles.
 
 <!-- git-koi:start -->
 <p align="center">
@@ -22,14 +22,12 @@ I’m Abdullah Zulfiqar, an applied AI and full-stack engineer in Pakistan. I pu
 
 ## Selected work
 
-| Project | My work | Evidence |
-| --- | --- | --- |
-| **Galahad vs. vLLM** | Designed and ran an NVIDIA A40 benchmark. With the cache sized for repeated long-context requests, median revisit latency fell from 3.29 s to 0.91 s, with 19.5% less measured GPU energy on the benchmark workload. | [Case study](https://abdullah-zulfiqar.vercel.app/portfolio/galahad-inference-benchmark) - [Methodology and results](https://github.com/i-redspector/galahad-benchmark-results) |
-| **Excedify — Enterprise PLM & APQP** | Led full-stack development for manufacturing quality workflows connecting engineering requirements, bills of materials, risk reviews, and submission approvals. | [Case study](https://abdullah-zulfiqar.vercel.app/portfolio/enterprise-cad-plm) |
-| **Cool Breeze Cars** | Built a vehicle booking platform for a Seychelles car rental business. The client returned for fixes and a later website upgrade. | [Case study](https://abdullah-zulfiqar.vercel.app/portfolio/cool-breeze-cars) |
-| **M3ATRON — Multi-Agent AI Tutor** | Led backend, database, and deployment work for a team final-year project. The tutor streams answers grounded in course materials and revisits prerequisites when learners get stuck. | [Case study](https://abdullah-zulfiqar.vercel.app/portfolio/m3atron-ai-system) |
-| **AI Receptionist 2.0 — Prototype** | Built a voice and text receptionist prototype that checks availability, confirms bookings, and syncs confirmed appointments to HubSpot. | [Case study](https://abdullah-zulfiqar.vercel.app/portfolio/ai-receptionist-2-0) |
-| **Android UVC Camera Redirection Framework** | Built a client-specific Android module routing system camera requests to an external USB camera on a Pixel 8a running EvolutionX 15. | [Case study](https://abdullah-zulfiqar.vercel.app/portfolio/android-uvc-camera) |
+- **[Galahad vs. vLLM](https://abdullah-zulfiqar.vercel.app/portfolio/galahad-inference-benchmark):** NVIDIA A40 benchmark I designed and ran. Median revisit latency fell from 3.29 s to 0.91 s, with 19.5% less measured GPU energy on the benchmark workload. [Methodology and results](https://github.com/i-redspector/galahad-benchmark-results)
+- **[Excedify, Enterprise PLM & APQP](https://abdullah-zulfiqar.vercel.app/portfolio/enterprise-cad-plm):** led full-stack development for manufacturing quality workflows, from requirements and bills of materials to risk reviews and approvals.
+- **[Cool Breeze Cars](https://abdullah-zulfiqar.vercel.app/portfolio/cool-breeze-cars):** vehicle booking platform for a Seychelles car rental business. The client came back for fixes and a later upgrade.
+- **[M3ATRON, Multi-Agent AI Tutor](https://abdullah-zulfiqar.vercel.app/portfolio/m3atron-ai-system):** led backend, database, and deployment for a team final-year project that streams answers grounded in course materials.
+- **[AI Receptionist 2.0](https://abdullah-zulfiqar.vercel.app/portfolio/ai-receptionist-2-0):** voice and text receptionist prototype that checks availability, confirms bookings, and syncs appointments to HubSpot.
+- **[Android UVC Camera Redirection](https://abdullah-zulfiqar.vercel.app/portfolio/android-uvc-camera):** Android module that routes system camera requests to an external USB camera on a Pixel 8a.
 
 ## Core stack
 
@@ -41,10 +39,12 @@ I’m Abdullah Zulfiqar, an applied AI and full-stack engineer in Pakistan. I pu
 | Cloud & Delivery | AWS, SST, Lambda, Docker, CI/CD |
 | Systems | C++, C#, .NET, Android/JNI |
 
+BS Computer Science, UMT Lahore (December 2026)
+
 Certified Ethical Hacker (CEH) · Google Cybersecurity · Google IT Support
 
 ## Work with me
 
-Based in Lahore, Pakistan (GMT+5). Open to full-time remote AI and full-stack roles, and available for AI workflow integration, full-stack product delivery, and LLM evaluation projects.
+Based in Gujranwala, Pakistan (GMT+5). Available for AI workflow integration, full-stack product delivery, and LLM evaluation projects.
 
 [Portfolio](https://abdullah-zulfiqar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/-abdullah-zulfiqar-/) · [Email](mailto:abdullahzulahmad6985@gmail.com)
