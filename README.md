@@ -47,4 +47,4 @@ Certified Ethical Hacker (CEH) · Google Cybersecurity · Google IT Support
 
 Based in Lahore, Pakistan (GMT+5). Open to full-time remote AI and full-stack roles, and available for AI workflow integration, full-stack product delivery, and LLM evaluation projects.
 
-[Portfolio](https://abdullah-zulfiqar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/-abdullah-zulfiqar-/) · [Freelancer (5.0 from 18 reviews, 100% on time)](https://www.freelancer.com/u/redspector) · [Email](mailto:abdullahzulahmad6985@gmail.com)
+[Portfolio](https://abdullah-zulfiqar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/-abdullah-zulfiqar-/) · [Email](mailto:abdullahzulahmad6985@gmail.com)
