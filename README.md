@@ -1,8 +1,18 @@
+<div align="center">
+
 # Abdullah Zulfiqar
 
-**Applied AI & Full-Stack Engineer**
+### Applied AI & Full-Stack Engineer
 
-Applied AI and full-stack engineer in Gujranwala, Pakistan. I build document-grounded AI assistants, multi-agent workflows, and the full-stack products around them. Open to full-time remote AI and full-stack roles.
+I build document-grounded AI assistants, multi-agent workflows, and the full-stack products around them.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://abdullah-zulfiqar.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/-abdullah-zulfiqar-/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahzulahmad6985@gmail.com)
+
+`Gujranwala, Pakistan (GMT+5)` · `Open to full-time remote AI and full-stack roles`
+
+</div>
 
 <!-- git-koi:start -->
 <p align="center">
@@ -16,9 +26,11 @@ Applied AI and full-stack engineer in Gujranwala, Pakistan. I build document-gro
 
 ## What I work on
 
-- **AI Workflow Integration:** document-grounded assistants, RAG pipelines, multi-agent workflows, and API/CRM integrations.
-- **Full-Stack Product Delivery:** customer-facing applications and internal tools, including interfaces, APIs, databases, and deployment.
-- **LLM Evaluation & GPU Benchmarking:** reproducible comparisons of answer correctness, latency, and measured GPU energy on defined workloads.
+| AI Workflow Integration | Full-Stack Product Delivery | LLM Evaluation & GPU Benchmarking |
+| --- | --- | --- |
+| Document-grounded assistants, RAG pipelines, multi-agent workflows, and API/CRM integrations. | Customer-facing applications and internal tools, including interfaces, APIs, databases, and deployment. | Reproducible comparisons of answer correctness, latency, and measured GPU energy on defined workloads. |
+
+> **Galahad vs. vLLM on an NVIDIA A40:** median revisit latency fell from **3.29 s to 0.91 s**, with **19.5% less** measured GPU energy on the benchmark workload.
 
 ## Selected work
 
@@ -43,6 +55,10 @@ Fixes I have sent upstream to the AI and security tools I work with. Each link s
 
 ## Core stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,py,fastapi,nodejs,postgres,supabase,aws,docker,githubactions,cpp,cs,dotnet,androidstudio&perline=8" alt="React, Next.js, TypeScript, Tailwind CSS, Python, FastAPI, Node.js, PostgreSQL, Supabase, AWS, Docker, GitHub Actions, C++, C#, .NET, Android" />
+</p>
+
 | Area | Technologies |
 | --- | --- |
 | Frontend | React, Next.js, TypeScript, Tailwind CSS |
@@ -51,12 +67,17 @@ Fixes I have sent upstream to the AI and security tools I work with. Each link s
 | Cloud & Delivery | AWS, SST, Lambda, Docker, CI/CD |
 | Systems | C++, C#, .NET, Android/JNI |
 
-BS Computer Science, UMT Lahore (December 2026)
+## Education & certifications
 
-Certified Ethical Hacker (CEH) · Google Cybersecurity · Google IT Support
+- **BS Computer Science**, UMT Lahore (December 2026)
+- **Certified Ethical Hacker (CEH)** · Google Cybersecurity · Google IT Support
 
 ## Work with me
 
-Based in Gujranwala, Pakistan (GMT+5). Available for AI workflow integration, full-stack product delivery, and LLM evaluation projects.
+Available for AI workflow integration, full-stack product delivery, and LLM evaluation projects.
+
+<div align="center">
 
 [Portfolio](https://abdullah-zulfiqar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/-abdullah-zulfiqar-/) · [Email](mailto:abdullahzulahmad6985@gmail.com)
+
+</div>
