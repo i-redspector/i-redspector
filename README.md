@@ -29,6 +29,18 @@ Applied AI and full-stack engineer in Gujranwala, Pakistan. I build document-gro
 - **[AI Receptionist 2.0](https://abdullah-zulfiqar.vercel.app/portfolio/ai-receptionist-2-0):** voice and text receptionist prototype that checks availability, confirms bookings, and syncs appointments to HubSpot.
 - **[Android UVC Camera Redirection](https://abdullah-zulfiqar.vercel.app/portfolio/android-uvc-camera):** Android module that routes system camera requests to an external USB camera on a Pixel 8a.
 
+## Open source
+
+Fixes I have sent upstream to the AI and security tools I work with. Each link shows the pull request's live review status.
+
+| Project | What I fixed | Pull request |
+| --- | --- | --- |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | **Urdu text splitting:** sentences now end on the Urdu full stop `۔` and question mark `؟`, so Urdu documents chunk cleanly for RAG | [#24833](https://github.com/run-llama/llama_index/pull/24833) |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | **Friendli LLM:** newer models no longer crash on `metadata`, with a new `context_window` option | [#24875](https://github.com/run-llama/llama_index/pull/24875) |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | **Qdrant vector store:** `NE` and `NIN` filters now treat missing and null keys the same way as the other stores | [#24878](https://github.com/run-llama/llama_index/pull/24878) |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | **Trivy Operator parser:** findings stay matched across Kubernetes ReplicaSet rollouts, so reimports close fixed issues | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
+| [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | **CVE-2020-7247:** the OpenSMTPD check now uses the standard SMTP port 25 | [#18383](https://github.com/projectdiscovery/nuclei-templates/pull/18383) |
+
 ## Core stack
 
 | Area | Technologies |
