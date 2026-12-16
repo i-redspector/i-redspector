@@ -48,11 +48,11 @@ Fixes I have sent upstream to the AI and security tools I work with. Each link s
 | Project | What I fixed | Pull request |
 | --- | --- | --- |
 | [LangBot](https://github.com/langbot-app/LangBot) | **Workflow canvas speed:** a 400-step workflow now draws data links in about 2 ms instead of 318 ms | [#3635](https://github.com/langbot-app/LangBot/pull/3635) ✅ merged |
+| [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | **CVE-2020-7247:** the OpenSMTPD check now uses the standard SMTP port 25 | [#18383](https://github.com/projectdiscovery/nuclei-templates/pull/18383) ✅ merged |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | **Urdu text splitting:** sentences now end on the Urdu full stop `۔` and question mark `؟`, so Urdu documents chunk cleanly for RAG | [#24833](https://github.com/run-llama/llama_index/pull/24833) |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | **Friendli LLM:** newer models no longer crash on `metadata`, with a new `context_window` option | [#24875](https://github.com/run-llama/llama_index/pull/24875) |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | **Qdrant vector store:** `NE` and `NIN` filters now treat missing and null keys the same way as the other stores | [#24878](https://github.com/run-llama/llama_index/pull/24878) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | **Trivy Operator parser:** findings stay matched across Kubernetes ReplicaSet rollouts, so reimports close fixed issues | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
-| [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | **CVE-2020-7247:** the OpenSMTPD check now uses the standard SMTP port 25 | [#18383](https://github.com/projectdiscovery/nuclei-templates/pull/18383) |
 
 ## Core stack
 
