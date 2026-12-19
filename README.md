@@ -46,25 +46,30 @@ I build document-grounded AI assistants, multi-agent workflows, and the full-sta
 Fixes I have sent upstream to the AI and security tools I work with. Each link shows the pull request's live status.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Merged-3-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="3 pull requests merged" />
-  <img src="https://img.shields.io/badge/In%20review-6-238636?style=for-the-badge&logo=github&logoColor=white" alt="6 pull requests in review" />
-  <img src="https://img.shields.io/badge/Projects-5-0969da?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="5 projects" />
+  <img src="https://img.shields.io/badge/Merged-4-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="4 pull requests merged" />
+  <img src="https://img.shields.io/badge/In%20review-16-238636?style=for-the-badge&logo=github&logoColor=white" alt="16 pull requests in review" />
+  <img src="https://img.shields.io/badge/Projects-10-0969da?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="10 projects" />
 </p>
 
 ### ✅ Merged
 
 | Project | What I fixed | Pull request |
 | --- | --- | --- |
-| [**LangBot**](https://github.com/langbot-app/LangBot) | **Workflow canvas speed:** a 400-step workflow now draws data links in about 2 ms instead of 318 ms | [#3635](https://github.com/langbot-app/LangBot/pull/3635) |
+| [**LangBot**](https://github.com/langbot-app/LangBot) | **Workflow canvas speed:** a 400-step workflow now draws data links in about 2 ms instead of 318 ms<br>**Variable line routing:** an 800-step workflow now routes its variable lines in about 4 ms instead of 57 ms | [#3635](https://github.com/langbot-app/LangBot/pull/3635)<br>[#3766](https://github.com/langbot-app/LangBot/pull/3766) |
 | [**nuclei-templates**](https://github.com/projectdiscovery/nuclei-templates) | **CVE-2020-7247:** the OpenSMTPD check now uses the standard SMTP port 25<br>**JavaScript templates:** the Dameng and Minecraft checks now run their pre-condition and code in one request | [#18383](https://github.com/projectdiscovery/nuclei-templates/pull/18383)<br>[#18532](https://github.com/projectdiscovery/nuclei-templates/pull/18532) |
 
 ### 🔍 In review
 
 | Project | What I fixed | Pull request |
 | --- | --- | --- |
+| [**httpx**](https://github.com/projectdiscovery/httpx) | **Unsafe mode network policy:** `-unsafe` requests and redirects now respect `-deny` and `-exclude private-ips`<br>**Unsafe mode SNI:** `-unsafe` now sends the `-sni` name in the TLS handshake<br>**Unsafe mode cookies:** `-H` and `-sf` cookies are merged into one `Cookie` header | [#2928](https://github.com/projectdiscovery/httpx/pull/2928)<br>[#2930](https://github.com/projectdiscovery/httpx/pull/2930)<br>[#2931](https://github.com/projectdiscovery/httpx/pull/2931) |
+| [**rawhttp**](https://github.com/projectdiscovery/rawhttp) | **Proxy fixes:** per-request proxies are used, proxy logins send the right header, SNI works through a proxy, and SOCKS5 proxies respect the timeout | [#594](https://github.com/projectdiscovery/rawhttp/pull/594)<br>[#595](https://github.com/projectdiscovery/rawhttp/pull/595)<br>[#596](https://github.com/projectdiscovery/rawhttp/pull/596)<br>[#597](https://github.com/projectdiscovery/rawhttp/pull/597) |
 | [**LlamaIndex**](https://github.com/run-llama/llama_index) | **Urdu text splitting:** sentences now end on the Urdu full stop `۔` and question mark `؟`, so Urdu documents chunk cleanly for RAG<br>**Friendli LLM:** newer models no longer crash on `metadata`, with a new `context_window` option<br>**Qdrant vector store:** `NE` and `NIN` filters now treat missing and null keys the same way as the other stores | [#24833](https://github.com/run-llama/llama_index/pull/24833)<br>[#24875](https://github.com/run-llama/llama_index/pull/24875)<br>[#24878](https://github.com/run-llama/llama_index/pull/24878) |
-| [**LangBot**](https://github.com/langbot-app/LangBot) | **Variable line routing:** an 800-step workflow now routes its variable lines in about 4 ms instead of 57 ms | [#3766](https://github.com/langbot-app/LangBot/pull/3766) |
 | [**subfinder**](https://github.com/projectdiscovery/subfinder) | **API key leak:** source API keys no longer show up in error messages and debug logs when a request fails | [#2107](https://github.com/projectdiscovery/subfinder/pull/2107) |
+| [**tlsx**](https://github.com/projectdiscovery/tlsx) | **Cancellable scans:** callers can stop a TLS connection, cipher scan or JARM probe with a context | [#1137](https://github.com/projectdiscovery/tlsx/pull/1137) |
+| [**notify**](https://github.com/projectdiscovery/notify) | **Gotify token:** the token no longer follows redirects to another port or to plain HTTP | [#625](https://github.com/projectdiscovery/notify/pull/625) |
+| [**simplehttpserver**](https://github.com/projectdiscovery/simplehttpserver) | **Directory listing crash:** `-py` listings no longer crash or mix files under many requests at once | [#245](https://github.com/projectdiscovery/simplehttpserver/pull/245) |
+| [**nuclei-templates**](https://github.com/projectdiscovery/nuclei-templates) | **PII false positives:** the Danish CPR, Irish PPS and ISBN-10 patterns no longer match any long number | [#18557](https://github.com/projectdiscovery/nuclei-templates/pull/18557) |
 | [**DefectDojo**](https://github.com/DefectDojo/django-DefectDojo) | **Trivy Operator parser:** findings stay matched across Kubernetes ReplicaSet rollouts, so reimports close fixed issues | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
 
 ## Core stack
