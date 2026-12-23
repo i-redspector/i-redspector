@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://abdullah-zulfiqar.vercel.app/"><img src="assets/header.svg" width="100%" alt="Abdullah Zulfiqar, Applied AI and Full-Stack Engineer. I build AI systems that survive real users. I benchmark AI on real hardware. I build web apps people can run their business on." /></a>
+  <a href="https://abdullah-zulfiqar.vercel.app/"><img src="assets/header-v3.svg" width="100%" alt="Abdullah Zulfiqar, Applied AI and Full-Stack Engineer. I build AI systems that survive real users. I benchmark AI on real hardware. I build web apps people can run their business on." /></a>
 </p>
 
 <p align="center">
-  <a href="https://abdullah-zulfiqar.vercel.app/portfolio/galahad-inference-benchmark"><img src="assets/benchmark.svg" width="100%" alt="Galahad vs. vLLM on an NVIDIA A40: median revisit latency fell from 3.29 s to 0.91 s, 3.6 times faster, with 19.5% less measured GPU energy" /></a>
+  <a href="https://abdullah-zulfiqar.vercel.app/portfolio/galahad-inference-benchmark"><img src="assets/benchmark-v3.svg" width="100%" alt="Galahad vs. vLLM on an NVIDIA A40: median revisit latency fell from 3.29 s to 0.91 s, 3.6 times faster, with 19.5% less measured GPU energy" /></a>
 </p>
 
 ### What I do
