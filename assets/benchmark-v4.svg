@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Galahad vs vLLM on an NVIDIA A40: median revisit latency 3.29 s to 0.91 s, 3.6 times faster, 19.5% less measured GPU energy">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    
+  </defs>
+  <clipPath id="card"><rect width="1200" height="230" rx="18"/></clipPath>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="230" fill="#111628"/>
+    <rect x="-40" y="-40" width="1280" height="310" fill="url(#grid)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;40 40" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="48" y="48" font-size="15" font-weight="600" fill="#ff4d5e" letter-spacing="2">HIGHLIGHT · GALAHAD VS. vLLM ON AN NVIDIA A40</text>
+    <text x="48" y="92" font-size="16" fill="#9da7b3">Median revisit latency (lower is better)</text>
+
+    <text x="48" y="130" font-size="15" fill="#c9d1d9">vLLM</text>
+    <rect x="130" y="116" height="20" rx="4" fill="#30363d" width="0"><animate attributeName="width" from="0" to="620" begin="0.3s" dur="1.6s" fill="freeze"/></rect>
+    <text x="762" y="131" font-size="15" fill="#c9d1d9" opacity="0">3.29 s<animate attributeName="opacity" from="0" to="1" begin="1.9s" dur="0.4s" fill="freeze"/></text>
+
+    <text x="48" y="168" font-size="15" fill="#c9d1d9">Galahad</text>
+    <rect x="130" y="154" height="20" rx="4" fill="#ff4d5e" width="0"><animate attributeName="width" from="0" to="172" begin="0.3s" dur="0.6s" fill="freeze"/></rect>
+    <text x="314" y="169" font-size="15" font-weight="700" fill="#ff4d5e" opacity="0">0.91 s<animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.4s" fill="freeze"/></text>
+
+    <line x1="860" y1="70" x2="860" y2="190" stroke="#30363d"/>
+    <text x="1010" y="118" font-size="46" font-weight="700" fill="#ff4d5e" text-anchor="middle">3.6× faster</text>
+    <text x="1010" y="168" font-size="30" font-weight="700" fill="#e6edf3" text-anchor="middle">19.5% <tspan font-size="17" font-weight="400" fill="#9da7b3">less GPU energy</tspan></text>
+    <text x="48" y="208" font-size="13" fill="#7d8590">Repeated long-context requests on the benchmark workload · measured, not estimated</text>
+  </g>
+</svg>

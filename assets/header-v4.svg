@@ -1,15 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Abdullah Zulfiqar, Applied AI and Full-Stack Engineer">
   <defs>
-        <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="1" fill="#ffffff" fill-opacity="0.13"/>
-    </pattern>
-    <pattern id="dots2" width="40" height="40" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="1.2" fill="#ffffff" fill-opacity="0.35"/>
-      <circle cx="30" cy="30" r="1.2" fill="#ffffff" fill-opacity="0.35"/>
-    </pattern>
-    <pattern id="dots3" width="40" height="40" patternUnits="userSpaceOnUse">
-      <circle cx="30" cy="10" r="1.2" fill="#ffffff" fill-opacity="0.35"/>
-      <circle cx="10" cy="30" r="1.2" fill="#ffffff" fill-opacity="0.35"/>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
     </pattern>
     <clipPath id="card"><rect width="1200" height="320" rx="18"/></clipPath>
     <clipPath id="t1"><rect x="0" y="0" height="320" width="0"><animate attributeName="width" values="0;640;640;0;0" keyTimes="0;0.12;0.27;0.32;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
@@ -17,20 +9,20 @@
     <clipPath id="t3"><rect x="0" y="0" height="320" width="0"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.666;0.8;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
   </defs>
   <g clip-path="url(#card)">
-    <rect width="1200" height="320" fill="#0d1117"/>
-    <rect width="1200" height="320" fill="url(#dots)"/>
-    <rect width="1200" height="320" fill="url(#dots2)" opacity="0"><animate attributeName="opacity" values="0;0.8;0" dur="4s" repeatCount="indefinite"/></rect>
-    <rect width="1200" height="320" fill="url(#dots3)" opacity="0"><animate attributeName="opacity" values="0;0.8;0" dur="4s" begin="2s" repeatCount="indefinite"/></rect>
+    <rect width="1200" height="320" fill="#111628"/>
+    <rect x="-40" y="-40" width="1280" height="400" fill="url(#grid)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;40 40" dur="8s" repeatCount="indefinite"/>
+    </rect>
   </g>
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
-    <text x="64" y="118" font-size="60" font-weight="700" fill="#ffffff">Abdullah Zulfiqar</text>
+    <text x="64" y="118" font-size="60" font-weight="700" fill="#ff4d5e">Abdullah Zulfiqar</text>
     <text x="66" y="162" font-size="24" font-weight="600" fill="#e6edf3" letter-spacing="0.5">Applied AI &amp; Full-Stack Engineer</text>
-    <rect x="66" y="180" height="3" rx="1.5" fill="#ff3b4e" width="0">
+    <rect x="66" y="180" height="3" rx="1.5" fill="#ff4d5e" width="0">
       <animate attributeName="width" values="0;120" dur="1.2s" fill="freeze"/>
     </rect>
   </g>
   <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="21" fill="#9da7b3">
-    <text x="66" y="236" fill="#ff3b4e">&gt;</text>
+    <text x="66" y="236" fill="#ff4d5e">&gt;</text>
     <g transform="translate(90 0)">
       <text y="236" clip-path="url(#t1)">I build AI systems that survive real users.</text>
       <text y="236" clip-path="url(#t2)">I benchmark AI on real hardware.</text>
