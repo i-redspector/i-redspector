@@ -1,27 +1,16 @@
-<div align="center">
+<p align="center">
+  <a href="https://abdullah-zulfiqar.vercel.app/"><img src="assets/header.svg" width="100%" alt="Abdullah Zulfiqar, Applied AI and Full-Stack Engineer. I build AI systems that survive real users. I benchmark AI on real hardware. I build web apps people can run their business on." /></a>
+</p>
 
-# Abdullah Zulfiqar
-
-**Applied AI & Full-Stack Engineer**
-
-</div>
-
-| | |
-| --- | --- |
-| **Builds** | Document-grounded AI assistants, multi-agent workflows, and the full-stack products around them |
-| **Security** | Certified Ethical Hacker; sends fixes upstream to the security tools I use |
-| **Based in** | Gujranwala, Pakistan (GMT+5) |
-| **Open to** | Full-time remote AI and full-stack roles |
-
----
+<p align="center">
+  <a href="https://abdullah-zulfiqar.vercel.app/portfolio/galahad-inference-benchmark"><img src="assets/benchmark.svg" width="100%" alt="Galahad vs. vLLM on an NVIDIA A40: median revisit latency fell from 3.29 s to 0.91 s, 3.6 times faster, with 19.5% less measured GPU energy" /></a>
+</p>
 
 ### What I do
 
-- **AI workflow integration:** document-grounded assistants, RAG pipelines, multi-agent workflows, and API and CRM integrations.
-- **Full-stack product delivery:** customer-facing apps and internal tools, from interface and API to database and deployment.
-- **LLM evaluation and GPU benchmarking:** reproducible comparisons of answer quality, latency, and measured GPU energy.
-
-> **Galahad vs. vLLM on an NVIDIA A40:** median revisit latency fell from **3.29 s to 0.91 s**, with **19.5% less** measured GPU energy.
+- **AI workflow integration:** AI workflows that answer from your documents, handle conversations, and connect to your APIs and CRM.
+- **Full-stack product delivery:** booking platforms and internal tools, including the interfaces, APIs, databases, and deployment they need.
+- **Security:** Certified Ethical Hacker; I send fixes upstream to the open source security tools I use.
 
 ---
 
