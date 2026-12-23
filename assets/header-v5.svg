@@ -15,7 +15,7 @@
     </rect>
   </g>
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
-    <text x="64" y="118" font-size="60" font-weight="700" fill="#ff4d5e">Abdullah Zulfiqar</text>
+    <text x="64" y="118" font-size="60" font-weight="700" fill="#ffffff">Abdullah Zulfiqar</text>
     <text x="66" y="162" font-size="24" font-weight="600" fill="#e6edf3" letter-spacing="0.5">Applied AI &amp; Full-Stack Engineer</text>
     <rect x="66" y="180" height="3" rx="1.5" fill="#ff4d5e" width="0">
       <animate attributeName="width" values="0;120" dur="1.2s" fill="freeze"/>
