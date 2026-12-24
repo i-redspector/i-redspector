@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **23 merged · 16 in review · 17 projects**
+Fixes I have sent upstream to the AI and security tools I use. **23 merged · 17 in review · 18 projects**
 
 **Merged**
 
@@ -58,6 +58,7 @@ Fixes I have sent upstream to the AI and security tools I use. **23 merged · 16
 | [LlamaIndex](https://github.com/run-llama/llama_index) | Urdu sentence splitting for RAG, a Friendli LLM crash fix, and consistent Qdrant `NE`/`NIN` filters | [#24833](https://github.com/run-llama/llama_index/pull/24833) · [#24875](https://github.com/run-llama/llama_index/pull/24875) · [#24878](https://github.com/run-llama/llama_index/pull/24878) |
 | [sarif](https://github.com/projectdiscovery/sarif) | SARIF reports no longer claim the scanned code lives in the scanner's own repository | [#11](https://github.com/projectdiscovery/sarif/pull/11) |
 | [interactsh-web](https://github.com/projectdiscovery/interactsh-web) | The web client generates payload IDs that interactsh-server 1.4 accepts, so hits show up again | [#262](https://github.com/projectdiscovery/interactsh-web/pull/262) |
+| [collaborator](https://github.com/projectdiscovery/collaborator) | Dependabot updates target the branch that exists, so they start arriving | [#22](https://github.com/projectdiscovery/collaborator/pull/22) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
 
 ---
