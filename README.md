@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **23 merged · 13 in review · 15 projects**
+Fixes I have sent upstream to the AI and security tools I use. **23 merged · 14 in review · 15 projects**
 
 **Merged**
 
@@ -53,7 +53,7 @@ Fixes I have sent upstream to the AI and security tools I use. **23 merged · 13
 | --- | --- | --- |
 | [nuclei](https://github.com/projectdiscovery/nuclei) | Empty environment variables stay empty in templates, and the cloud API key stays off other hosts on redirect | [#9075](https://github.com/projectdiscovery/nuclei/pull/9075) · [#9117](https://github.com/projectdiscovery/nuclei/pull/9117) |
 | [uncover](https://github.com/projectdiscovery/uncover) | API keys no longer appear in connection and timeout errors | [#855](https://github.com/projectdiscovery/uncover/pull/855) |
-| [utils](https://github.com/projectdiscovery/utils) | The cloud API key stays off other hosts on redirect, `http://intranet/` style hosts and `HTTPS://` links parse correctly, and `IndexAny` and `Truncate` return the right result | [#905](https://github.com/projectdiscovery/utils/pull/905) · [#907](https://github.com/projectdiscovery/utils/pull/907) · [#908](https://github.com/projectdiscovery/utils/pull/908) · [#909](https://github.com/projectdiscovery/utils/pull/909) · [#910](https://github.com/projectdiscovery/utils/pull/910) |
+| [utils](https://github.com/projectdiscovery/utils) | The cloud API key stays off other hosts on redirect, `http://intranet/` style hosts and `HTTPS://` links parse correctly, a single IPv6 address is a /128 instead of a /64, and `IndexAny` and `Truncate` return the right result | [#905](https://github.com/projectdiscovery/utils/pull/905) · [#907](https://github.com/projectdiscovery/utils/pull/907) · [#908](https://github.com/projectdiscovery/utils/pull/908) · [#909](https://github.com/projectdiscovery/utils/pull/909) · [#910](https://github.com/projectdiscovery/utils/pull/910) · [#911](https://github.com/projectdiscovery/utils/pull/911) |
 | [rawhttp](https://github.com/projectdiscovery/rawhttp) | The proxy login header is sent correctly | [#595](https://github.com/projectdiscovery/rawhttp/pull/595) |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | Urdu sentence splitting for RAG, a Friendli LLM crash fix, and consistent Qdrant `NE`/`NIN` filters | [#24833](https://github.com/run-llama/llama_index/pull/24833) · [#24875](https://github.com/run-llama/llama_index/pull/24875) · [#24878](https://github.com/run-llama/llama_index/pull/24878) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
