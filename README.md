@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **24 merged · 17 in review · 19 projects**
+Fixes I have sent upstream to the AI and security tools I use. **24 merged · 18 in review · 19 projects**
 
 **Merged**
 
@@ -61,6 +61,7 @@ Fixes I have sent upstream to the AI and security tools I use. **24 merged · 17
 | [interactsh-web](https://github.com/projectdiscovery/interactsh-web) | The web client generates payload IDs that interactsh-server 1.4 accepts, so hits show up again | [#262](https://github.com/projectdiscovery/interactsh-web/pull/262) |
 | [collaborator](https://github.com/projectdiscovery/collaborator) | Dependabot updates target the branch that exists, so they start arriving | [#22](https://github.com/projectdiscovery/collaborator/pull/22) |
 | [mapcidr](https://github.com/projectdiscovery/mapcidr) | `-mi` now filters the output of `-c`, `-s`, `-si` and `-a` too, as `-fi` already did | [#978](https://github.com/projectdiscovery/mapcidr/pull/978) |
+| [tlsx](https://github.com/projectdiscovery/tlsx) | `-mm` checks the certificate against the `-sni` name, as `-vc` already did | [#1174](https://github.com/projectdiscovery/tlsx/pull/1174) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
 
 ---
