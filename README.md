@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **23 merged · 17 in review · 18 projects**
+Fixes I have sent upstream to the AI and security tools I use. **24 merged · 17 in review · 19 projects**
 
 **Merged**
 
@@ -46,12 +46,13 @@ Fixes I have sent upstream to the AI and security tools I use. **23 merged · 17
 | [simplehttpserver](https://github.com/projectdiscovery/simplehttpserver) | `-py` directory listings no longer crash under many requests at once | [#245](https://github.com/projectdiscovery/simplehttpserver/pull/245) |
 | [asnmap](https://github.com/projectdiscovery/asnmap) | The cloud API key stays off other hosts on redirect | [#864](https://github.com/projectdiscovery/asnmap/pull/864) |
 | [interactsh](https://github.com/projectdiscovery/interactsh) | The TLS check response is closed, so its connection is reused | [#1625](https://github.com/projectdiscovery/interactsh/pull/1625) |
+| [nuclei](https://github.com/projectdiscovery/nuclei) | Empty environment variables stay empty in templates | [#9075](https://github.com/projectdiscovery/nuclei/pull/9075) |
 
 **In review**
 
 | Project | Contribution | PR |
 | --- | --- | --- |
-| [nuclei](https://github.com/projectdiscovery/nuclei) | Empty environment variables stay empty in templates, and the cloud API key stays off other hosts on redirect | [#9075](https://github.com/projectdiscovery/nuclei/pull/9075) · [#9117](https://github.com/projectdiscovery/nuclei/pull/9117) |
+| [nuclei](https://github.com/projectdiscovery/nuclei) | The cloud API key stays off other hosts on redirect | [#9117](https://github.com/projectdiscovery/nuclei/pull/9117) |
 | [uncover](https://github.com/projectdiscovery/uncover) | API keys no longer appear in connection and timeout errors | [#855](https://github.com/projectdiscovery/uncover/pull/855) |
 | [utils](https://github.com/projectdiscovery/utils) | The cloud API key stays off other hosts on redirect, `http://intranet/` style hosts and `HTTPS://` links parse correctly, a single IPv6 address is a /128 instead of a /64, and `IndexAny` and `Truncate` return the right result | [#905](https://github.com/projectdiscovery/utils/pull/905) · [#907](https://github.com/projectdiscovery/utils/pull/907) · [#908](https://github.com/projectdiscovery/utils/pull/908) · [#909](https://github.com/projectdiscovery/utils/pull/909) · [#910](https://github.com/projectdiscovery/utils/pull/910) · [#911](https://github.com/projectdiscovery/utils/pull/911) |
 | [rawhttp](https://github.com/projectdiscovery/rawhttp) | The proxy login header is sent correctly | [#595](https://github.com/projectdiscovery/rawhttp/pull/595) |
@@ -59,6 +60,7 @@ Fixes I have sent upstream to the AI and security tools I use. **23 merged · 17
 | [sarif](https://github.com/projectdiscovery/sarif) | SARIF reports no longer claim the scanned code lives in the scanner's own repository | [#11](https://github.com/projectdiscovery/sarif/pull/11) |
 | [interactsh-web](https://github.com/projectdiscovery/interactsh-web) | The web client generates payload IDs that interactsh-server 1.4 accepts, so hits show up again | [#262](https://github.com/projectdiscovery/interactsh-web/pull/262) |
 | [collaborator](https://github.com/projectdiscovery/collaborator) | Dependabot updates target the branch that exists, so they start arriving | [#22](https://github.com/projectdiscovery/collaborator/pull/22) |
+| [mapcidr](https://github.com/projectdiscovery/mapcidr) | `-mi` now filters the output of `-c`, `-s`, `-si` and `-a` too, as `-fi` already did | [#978](https://github.com/projectdiscovery/mapcidr/pull/978) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
 
 ---
