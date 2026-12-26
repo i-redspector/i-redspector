@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **24 merged · 18 in review · 19 projects**
+Fixes I have sent upstream to the AI and security tools I use. **29 merged · 13 in review · 19 projects**
 
 **Merged**
 
@@ -47,6 +47,7 @@ Fixes I have sent upstream to the AI and security tools I use. **24 merged · 18
 | [asnmap](https://github.com/projectdiscovery/asnmap) | The cloud API key stays off other hosts on redirect | [#864](https://github.com/projectdiscovery/asnmap/pull/864) |
 | [interactsh](https://github.com/projectdiscovery/interactsh) | The TLS check response is closed, so its connection is reused | [#1625](https://github.com/projectdiscovery/interactsh/pull/1625) |
 | [nuclei](https://github.com/projectdiscovery/nuclei) | Empty environment variables stay empty in templates | [#9075](https://github.com/projectdiscovery/nuclei/pull/9075) |
+| [utils](https://github.com/projectdiscovery/utils) | `http://intranet/` style hosts and `HTTPS://` links parse correctly, a single IPv6 address is a /128 instead of a /64, and `IndexAny` and `Truncate` return the right result | [#907](https://github.com/projectdiscovery/utils/pull/907) · [#908](https://github.com/projectdiscovery/utils/pull/908) · [#909](https://github.com/projectdiscovery/utils/pull/909) · [#910](https://github.com/projectdiscovery/utils/pull/910) · [#911](https://github.com/projectdiscovery/utils/pull/911) |
 
 **In review**
 
@@ -54,7 +55,7 @@ Fixes I have sent upstream to the AI and security tools I use. **24 merged · 18
 | --- | --- | --- |
 | [nuclei](https://github.com/projectdiscovery/nuclei) | The cloud API key stays off other hosts on redirect | [#9117](https://github.com/projectdiscovery/nuclei/pull/9117) |
 | [uncover](https://github.com/projectdiscovery/uncover) | API keys no longer appear in connection and timeout errors | [#855](https://github.com/projectdiscovery/uncover/pull/855) |
-| [utils](https://github.com/projectdiscovery/utils) | The cloud API key stays off other hosts on redirect, `http://intranet/` style hosts and `HTTPS://` links parse correctly, a single IPv6 address is a /128 instead of a /64, and `IndexAny` and `Truncate` return the right result | [#905](https://github.com/projectdiscovery/utils/pull/905) · [#907](https://github.com/projectdiscovery/utils/pull/907) · [#908](https://github.com/projectdiscovery/utils/pull/908) · [#909](https://github.com/projectdiscovery/utils/pull/909) · [#910](https://github.com/projectdiscovery/utils/pull/910) · [#911](https://github.com/projectdiscovery/utils/pull/911) |
+| [utils](https://github.com/projectdiscovery/utils) | The cloud API key stays off other hosts on redirect | [#905](https://github.com/projectdiscovery/utils/pull/905) |
 | [rawhttp](https://github.com/projectdiscovery/rawhttp) | The proxy login header is sent correctly | [#595](https://github.com/projectdiscovery/rawhttp/pull/595) |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | Urdu sentence splitting for RAG, a Friendli LLM crash fix, and consistent Qdrant `NE`/`NIN` filters | [#24833](https://github.com/run-llama/llama_index/pull/24833) · [#24875](https://github.com/run-llama/llama_index/pull/24875) · [#24878](https://github.com/run-llama/llama_index/pull/24878) |
 | [sarif](https://github.com/projectdiscovery/sarif) | SARIF reports no longer claim the scanned code lives in the scanner's own repository | [#11](https://github.com/projectdiscovery/sarif/pull/11) |
