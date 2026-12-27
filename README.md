@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **31 merged · 12 in review · 20 projects**
+Fixes I have sent upstream to the AI and security tools I use. **32 merged · 11 in review · 20 projects**
 
 **Merged**
 
@@ -49,6 +49,7 @@ Fixes I have sent upstream to the AI and security tools I use. **31 merged · 12
 | [nuclei](https://github.com/projectdiscovery/nuclei) | Empty environment variables stay empty in templates | [#9075](https://github.com/projectdiscovery/nuclei/pull/9075) |
 | [utils](https://github.com/projectdiscovery/utils) | `http://intranet/` style hosts and `HTTPS://` links parse correctly, a single IPv6 address is a /128 instead of a /64, and `IndexAny` and `Truncate` return the right result | [#907](https://github.com/projectdiscovery/utils/pull/907) · [#908](https://github.com/projectdiscovery/utils/pull/908) · [#909](https://github.com/projectdiscovery/utils/pull/909) · [#910](https://github.com/projectdiscovery/utils/pull/910) · [#911](https://github.com/projectdiscovery/utils/pull/911) |
 | [mapcidr](https://github.com/projectdiscovery/mapcidr) | `-mi` now filters the output of `-c`, `-s`, `-si` and `-a` too, as `-fi` already did | [#978](https://github.com/projectdiscovery/mapcidr/pull/978) |
+| [proxify](https://github.com/projectdiscovery/proxify) | Match-replace rules rewrite chunked request and response bodies whole instead of cutting them short | [#936](https://github.com/projectdiscovery/proxify/pull/936) |
 
 **In review**
 
@@ -62,7 +63,6 @@ Fixes I have sent upstream to the AI and security tools I use. **31 merged · 12
 | [sarif](https://github.com/projectdiscovery/sarif) | SARIF reports no longer claim the scanned code lives in the scanner's own repository | [#11](https://github.com/projectdiscovery/sarif/pull/11) |
 | [interactsh-web](https://github.com/projectdiscovery/interactsh-web) | The web client generates payload IDs that interactsh-server 1.4 accepts, so hits show up again | [#262](https://github.com/projectdiscovery/interactsh-web/pull/262) |
 | [collaborator](https://github.com/projectdiscovery/collaborator) | Dependabot updates target the branch that exists, so they start arriving | [#22](https://github.com/projectdiscovery/collaborator/pull/22) |
-| [proxify](https://github.com/projectdiscovery/proxify) | Match-replace rules rewrite chunked request and response bodies whole instead of cutting them short | [#936](https://github.com/projectdiscovery/proxify/pull/936) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
 
 ---
