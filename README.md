@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **32 merged · 16 in review · 23 projects**
+Fixes I have sent upstream to the AI and security tools I use. **34 merged · 14 in review · 23 projects**
 
 **Merged**
 
@@ -37,12 +37,12 @@ Fixes I have sent upstream to the AI and security tools I use. **32 merged · 16
 | --- | --- | --- |
 | [LangBot](https://github.com/langbot-app/LangBot) | Workflow canvas draws data links in 2 ms instead of 318 ms, and routes variable lines in 4 ms instead of 57 ms | [#3635](https://github.com/langbot-app/LangBot/pull/3635) · [#3766](https://github.com/langbot-app/LangBot/pull/3766) |
 | [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | Fixed the CVE-2020-7247 port and the Dameng and Minecraft JavaScript checks, and stopped PII patterns from matching any long number | [#18383](https://github.com/projectdiscovery/nuclei-templates/pull/18383) · [#18532](https://github.com/projectdiscovery/nuclei-templates/pull/18532) · [#18557](https://github.com/projectdiscovery/nuclei-templates/pull/18557) |
-| [httpx](https://github.com/projectdiscovery/httpx) | `-unsafe` mode now sends the `-sni` name, respects the network policy and merges cookies into one header | [#2928](https://github.com/projectdiscovery/httpx/pull/2928) · [#2930](https://github.com/projectdiscovery/httpx/pull/2930) · [#2931](https://github.com/projectdiscovery/httpx/pull/2931) |
+| [httpx](https://github.com/projectdiscovery/httpx) | `-unsafe` mode now sends the `-sni` name, respects the network policy and merges cookies into one header; the cloud API key stays off other hosts on redirect | [#2928](https://github.com/projectdiscovery/httpx/pull/2928) · [#2930](https://github.com/projectdiscovery/httpx/pull/2930) · [#2931](https://github.com/projectdiscovery/httpx/pull/2931) · [#3021](https://github.com/projectdiscovery/httpx/pull/3021) |
 | [rawhttp](https://github.com/projectdiscovery/rawhttp) | Per-request proxies work, SOCKS5 proxies respect the timeout, the SNI option works through a proxy, and credentials are no longer sent to another host on redirect | [#594](https://github.com/projectdiscovery/rawhttp/pull/594) · [#596](https://github.com/projectdiscovery/rawhttp/pull/596) · [#597](https://github.com/projectdiscovery/rawhttp/pull/597) · [#598](https://github.com/projectdiscovery/rawhttp/pull/598) |
 | [notify](https://github.com/projectdiscovery/notify) | The Gotify token and custom webhook headers no longer follow redirects to another site | [#625](https://github.com/projectdiscovery/notify/pull/625) · [#626](https://github.com/projectdiscovery/notify/pull/626) |
 | [subfinder](https://github.com/projectdiscovery/subfinder) | API keys no longer appear in error messages, multi-part keys keep colons in the secret, and source key headers stay off other hosts on redirect, zoned IPv6 hosts included | [#2107](https://github.com/projectdiscovery/subfinder/pull/2107) · [#2113](https://github.com/projectdiscovery/subfinder/pull/2113) · [#2117](https://github.com/projectdiscovery/subfinder/pull/2117) · [#2118](https://github.com/projectdiscovery/subfinder/pull/2118) |
 | [uncover](https://github.com/projectdiscovery/uncover) | Search engine API key headers stay off other hosts on redirect | [#856](https://github.com/projectdiscovery/uncover/pull/856) |
-| [tlsx](https://github.com/projectdiscovery/tlsx) | Callers can cancel a TLS connection, cipher scan or JARM probe with a context, and `-mm` checks the certificate against the `-sni` name | [#1137](https://github.com/projectdiscovery/tlsx/pull/1137) · [#1174](https://github.com/projectdiscovery/tlsx/pull/1174) |
+| [tlsx](https://github.com/projectdiscovery/tlsx) | Callers can cancel a TLS connection, cipher scan or JARM probe with a context, and `-mm` checks the certificate against the `-sni` name; the cloud API key stays off other hosts on redirect | [#1137](https://github.com/projectdiscovery/tlsx/pull/1137) · [#1174](https://github.com/projectdiscovery/tlsx/pull/1174) · [#1200](https://github.com/projectdiscovery/tlsx/pull/1200) |
 | [simplehttpserver](https://github.com/projectdiscovery/simplehttpserver) | `-py` directory listings no longer crash under many requests at once | [#245](https://github.com/projectdiscovery/simplehttpserver/pull/245) |
 | [asnmap](https://github.com/projectdiscovery/asnmap) | The cloud API key stays off other hosts on redirect | [#864](https://github.com/projectdiscovery/asnmap/pull/864) |
 | [interactsh](https://github.com/projectdiscovery/interactsh) | The TLS check response is closed, so its connection is reused | [#1625](https://github.com/projectdiscovery/interactsh/pull/1625) |
@@ -66,9 +66,7 @@ Fixes I have sent upstream to the AI and security tools I use. **32 merged · 16
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
 | [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names | [#5826](https://github.com/anchore/syft/pull/5826) |
 | [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
-| [httpx](https://github.com/projectdiscovery/httpx) | The cloud API key stays off other hosts on redirect | [#3021](https://github.com/projectdiscovery/httpx/pull/3021) |
 | [naabu](https://github.com/projectdiscovery/naabu) | The cloud API key stays off other hosts on redirect | [#1966](https://github.com/projectdiscovery/naabu/pull/1966) |
-| [tlsx](https://github.com/projectdiscovery/tlsx) | The cloud API key stays off other hosts on redirect | [#1200](https://github.com/projectdiscovery/tlsx/pull/1200) |
 
 ---
 
