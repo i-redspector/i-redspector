@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **32 merged · 13 in review · 22 projects**
+Fixes I have sent upstream to the AI and security tools I use. **32 merged · 16 in review · 23 projects**
 
 **Merged**
 
@@ -66,6 +66,9 @@ Fixes I have sent upstream to the AI and security tools I use. **32 merged · 13
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
 | [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names | [#5826](https://github.com/anchore/syft/pull/5826) |
 | [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
+| [httpx](https://github.com/projectdiscovery/httpx) | The cloud API key stays off other hosts on redirect | [#3021](https://github.com/projectdiscovery/httpx/pull/3021) |
+| [naabu](https://github.com/projectdiscovery/naabu) | The cloud API key stays off other hosts on redirect | [#1966](https://github.com/projectdiscovery/naabu/pull/1966) |
+| [tlsx](https://github.com/projectdiscovery/tlsx) | The cloud API key stays off other hosts on redirect | [#1200](https://github.com/projectdiscovery/tlsx/pull/1200) |
 
 ---
 
