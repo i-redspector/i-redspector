@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **32 merged · 11 in review · 20 projects**
+Fixes I have sent upstream to the AI and security tools I use. **32 merged · 13 in review · 22 projects**
 
 **Merged**
 
@@ -64,6 +64,8 @@ Fixes I have sent upstream to the AI and security tools I use. **32 merged · 11
 | [interactsh-web](https://github.com/projectdiscovery/interactsh-web) | The web client generates payload IDs that interactsh-server 1.4 accepts, so hits show up again | [#262](https://github.com/projectdiscovery/interactsh-web/pull/262) |
 | [collaborator](https://github.com/projectdiscovery/collaborator) | Dependabot updates target the branch that exists, so they start arriving | [#22](https://github.com/projectdiscovery/collaborator/pull/22) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
+| [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names | [#5826](https://github.com/anchore/syft/pull/5826) |
+| [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
 
 ---
 
