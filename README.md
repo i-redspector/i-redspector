@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **34 merged · 21 in review · 23 projects**
+Fixes I have sent upstream to the AI and security tools I use. **36 merged · 19 in review · 23 projects**
 
 **Merged**
 
@@ -41,10 +41,10 @@ Fixes I have sent upstream to the AI and security tools I use. **34 merged · 21
 | [rawhttp](https://github.com/projectdiscovery/rawhttp) | Per-request proxies work, SOCKS5 proxies respect the timeout, the SNI option works through a proxy, and credentials are no longer sent to another host on redirect | [#594](https://github.com/projectdiscovery/rawhttp/pull/594) · [#596](https://github.com/projectdiscovery/rawhttp/pull/596) · [#597](https://github.com/projectdiscovery/rawhttp/pull/597) · [#598](https://github.com/projectdiscovery/rawhttp/pull/598) |
 | [notify](https://github.com/projectdiscovery/notify) | The Gotify token and custom webhook headers no longer follow redirects to another site | [#625](https://github.com/projectdiscovery/notify/pull/625) · [#626](https://github.com/projectdiscovery/notify/pull/626) |
 | [subfinder](https://github.com/projectdiscovery/subfinder) | API keys no longer appear in error messages, multi-part keys keep colons in the secret, and source key headers stay off other hosts on redirect, zoned IPv6 hosts included | [#2107](https://github.com/projectdiscovery/subfinder/pull/2107) · [#2113](https://github.com/projectdiscovery/subfinder/pull/2113) · [#2117](https://github.com/projectdiscovery/subfinder/pull/2117) · [#2118](https://github.com/projectdiscovery/subfinder/pull/2118) |
-| [uncover](https://github.com/projectdiscovery/uncover) | Search engine API key headers stay off other hosts on redirect | [#856](https://github.com/projectdiscovery/uncover/pull/856) |
+| [uncover](https://github.com/projectdiscovery/uncover) | Search engine API key headers stay off other hosts on redirect, also on a chain that leaves the host or drops to http | [#856](https://github.com/projectdiscovery/uncover/pull/856) · [#877](https://github.com/projectdiscovery/uncover/pull/877) |
 | [tlsx](https://github.com/projectdiscovery/tlsx) | Callers can cancel a TLS connection, cipher scan or JARM probe with a context, and `-mm` checks the certificate against the `-sni` name; the cloud API key stays off other hosts on redirect | [#1137](https://github.com/projectdiscovery/tlsx/pull/1137) · [#1174](https://github.com/projectdiscovery/tlsx/pull/1174) · [#1200](https://github.com/projectdiscovery/tlsx/pull/1200) |
 | [simplehttpserver](https://github.com/projectdiscovery/simplehttpserver) | `-py` directory listings no longer crash under many requests at once | [#245](https://github.com/projectdiscovery/simplehttpserver/pull/245) |
-| [asnmap](https://github.com/projectdiscovery/asnmap) | The cloud API key stays off other hosts on redirect | [#864](https://github.com/projectdiscovery/asnmap/pull/864) |
+| [asnmap](https://github.com/projectdiscovery/asnmap) | The cloud API key stays off other hosts on redirect, also on a chain that leaves the host and comes back | [#864](https://github.com/projectdiscovery/asnmap/pull/864) · [#878](https://github.com/projectdiscovery/asnmap/pull/878) |
 | [interactsh](https://github.com/projectdiscovery/interactsh) | The TLS check response is closed, so its connection is reused | [#1625](https://github.com/projectdiscovery/interactsh/pull/1625) |
 | [nuclei](https://github.com/projectdiscovery/nuclei) | Empty environment variables stay empty in templates | [#9075](https://github.com/projectdiscovery/nuclei/pull/9075) |
 | [utils](https://github.com/projectdiscovery/utils) | `http://intranet/` style hosts and `HTTPS://` links parse correctly, a single IPv6 address is a /128 instead of a /64, and `IndexAny` and `Truncate` return the right result | [#907](https://github.com/projectdiscovery/utils/pull/907) · [#908](https://github.com/projectdiscovery/utils/pull/908) · [#909](https://github.com/projectdiscovery/utils/pull/909) · [#910](https://github.com/projectdiscovery/utils/pull/910) · [#911](https://github.com/projectdiscovery/utils/pull/911) |
@@ -56,7 +56,7 @@ Fixes I have sent upstream to the AI and security tools I use. **34 merged · 21
 | Project | Contribution | PR |
 | --- | --- | --- |
 | [nuclei](https://github.com/projectdiscovery/nuclei) | The cloud API key stays off other hosts on redirect | [#9117](https://github.com/projectdiscovery/nuclei/pull/9117) |
-| [uncover](https://github.com/projectdiscovery/uncover) | API keys no longer appear in connection and timeout errors, and stay off a redirect chain that leaves the host or drops to http | [#855](https://github.com/projectdiscovery/uncover/pull/855) · [#877](https://github.com/projectdiscovery/uncover/pull/877) |
+| [uncover](https://github.com/projectdiscovery/uncover) | API keys no longer appear in connection and timeout errors | [#855](https://github.com/projectdiscovery/uncover/pull/855) |
 | [utils](https://github.com/projectdiscovery/utils) | The cloud API key stays off other hosts on redirect | [#905](https://github.com/projectdiscovery/utils/pull/905) |
 | [rawhttp](https://github.com/projectdiscovery/rawhttp) | The proxy login header is sent correctly | [#595](https://github.com/projectdiscovery/rawhttp/pull/595) |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | Urdu sentence splitting for RAG, a Friendli LLM crash fix, and consistent Qdrant `NE`/`NIN` filters | [#24833](https://github.com/run-llama/llama_index/pull/24833) · [#24875](https://github.com/run-llama/llama_index/pull/24875) · [#24878](https://github.com/run-llama/llama_index/pull/24878) |
@@ -67,7 +67,6 @@ Fixes I have sent upstream to the AI and security tools I use. **34 merged · 21
 | [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names, pip option lines in requirements.txt are no longer reported as errors, and URL fragments like #egg= are kept | [#5826](https://github.com/anchore/syft/pull/5826) · [#5828](https://github.com/anchore/syft/pull/5828) · [#5829](https://github.com/anchore/syft/pull/5829) |
 | [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
 | [naabu](https://github.com/projectdiscovery/naabu) | The cloud API key stays off other hosts on redirect | [#1966](https://github.com/projectdiscovery/naabu/pull/1966) |
-| [asnmap](https://github.com/projectdiscovery/asnmap) | The API key stays off a redirect chain that leaves the host and comes back | [#878](https://github.com/projectdiscovery/asnmap/pull/878) |
 
 ---
 
