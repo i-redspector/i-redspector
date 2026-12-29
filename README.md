@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **34 merged · 18 in review · 23 projects**
+Fixes I have sent upstream to the AI and security tools I use. **34 merged · 20 in review · 23 projects**
 
 **Merged**
 
@@ -56,7 +56,7 @@ Fixes I have sent upstream to the AI and security tools I use. **34 merged · 18
 | Project | Contribution | PR |
 | --- | --- | --- |
 | [nuclei](https://github.com/projectdiscovery/nuclei) | The cloud API key stays off other hosts on redirect | [#9117](https://github.com/projectdiscovery/nuclei/pull/9117) |
-| [uncover](https://github.com/projectdiscovery/uncover) | API keys no longer appear in connection and timeout errors | [#855](https://github.com/projectdiscovery/uncover/pull/855) |
+| [uncover](https://github.com/projectdiscovery/uncover) | API keys no longer appear in connection and timeout errors, and stay off a redirect chain that leaves the host or drops to http | [#855](https://github.com/projectdiscovery/uncover/pull/855) · [#877](https://github.com/projectdiscovery/uncover/pull/877) |
 | [utils](https://github.com/projectdiscovery/utils) | The cloud API key stays off other hosts on redirect | [#905](https://github.com/projectdiscovery/utils/pull/905) |
 | [rawhttp](https://github.com/projectdiscovery/rawhttp) | The proxy login header is sent correctly | [#595](https://github.com/projectdiscovery/rawhttp/pull/595) |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | Urdu sentence splitting for RAG, a Friendli LLM crash fix, and consistent Qdrant `NE`/`NIN` filters | [#24833](https://github.com/run-llama/llama_index/pull/24833) · [#24875](https://github.com/run-llama/llama_index/pull/24875) · [#24878](https://github.com/run-llama/llama_index/pull/24878) |
@@ -64,7 +64,7 @@ Fixes I have sent upstream to the AI and security tools I use. **34 merged · 18
 | [interactsh-web](https://github.com/projectdiscovery/interactsh-web) | The web client generates payload IDs that interactsh-server 1.4 accepts, so hits show up again, also for browsers that kept an old ID | [#262](https://github.com/projectdiscovery/interactsh-web/pull/262) · [#264](https://github.com/projectdiscovery/interactsh-web/pull/264) |
 | [collaborator](https://github.com/projectdiscovery/collaborator) | Dependabot updates target the branch that exists, so they start arriving | [#22](https://github.com/projectdiscovery/collaborator/pull/22) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts, and Trivy findings keep their CVSSv3 data next to CVSSv4 | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) · [#17361](https://github.com/DefectDojo/django-DefectDojo/pull/17361) |
-| [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names, and pip option lines in requirements.txt are no longer reported as errors | [#5826](https://github.com/anchore/syft/pull/5826) · [#5828](https://github.com/anchore/syft/pull/5828) |
+| [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names, pip option lines in requirements.txt are no longer reported as errors, and URL fragments like #egg= are kept | [#5826](https://github.com/anchore/syft/pull/5826) · [#5828](https://github.com/anchore/syft/pull/5828) · [#5829](https://github.com/anchore/syft/pull/5829) |
 | [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
 | [naabu](https://github.com/projectdiscovery/naabu) | The cloud API key stays off other hosts on redirect | [#1966](https://github.com/projectdiscovery/naabu/pull/1966) |
 | [asnmap](https://github.com/projectdiscovery/asnmap) | The API key stays off a redirect chain that leaves the host and comes back | [#878](https://github.com/projectdiscovery/asnmap/pull/878) |
