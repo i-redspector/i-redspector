@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **36 merged · 21 in review · 25 projects**
+Fixes I have sent upstream to the AI and security tools I use. **36 merged · 22 in review · 26 projects**
 
 **Merged**
 
@@ -69,6 +69,7 @@ Fixes I have sent upstream to the AI and security tools I use. **36 merged · 21
 | [naabu](https://github.com/projectdiscovery/naabu) | The cloud API key stays off other hosts on redirect | [#1966](https://github.com/projectdiscovery/naabu/pull/1966) |
 | [freeport](https://github.com/projectdiscovery/freeport) | Free ports can be found on a network interface and on IPv6 addresses | [#47](https://github.com/projectdiscovery/freeport/pull/47) |
 | [useragent](https://github.com/projectdiscovery/useragent) | The safari filter picks Safari user agents again | [#287](https://github.com/projectdiscovery/useragent/pull/287) |
+| [hmap](https://github.com/projectdiscovery/hmap) | The hybrid map scans each key once, with its current value | [#260](https://github.com/projectdiscovery/hmap/pull/260) |
 
 ---
 
