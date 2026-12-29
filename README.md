@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **36 merged · 19 in review · 23 projects**
+Fixes I have sent upstream to the AI and security tools I use. **36 merged · 20 in review · 24 projects**
 
 **Merged**
 
@@ -67,6 +67,7 @@ Fixes I have sent upstream to the AI and security tools I use. **36 merged · 19
 | [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names, pip option lines in requirements.txt are no longer reported as errors, and URL fragments like #egg= are kept | [#5826](https://github.com/anchore/syft/pull/5826) · [#5828](https://github.com/anchore/syft/pull/5828) · [#5829](https://github.com/anchore/syft/pull/5829) |
 | [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
 | [naabu](https://github.com/projectdiscovery/naabu) | The cloud API key stays off other hosts on redirect | [#1966](https://github.com/projectdiscovery/naabu/pull/1966) |
+| [freeport](https://github.com/projectdiscovery/freeport) | Free ports can be found on a network interface and on IPv6 addresses | [#47](https://github.com/projectdiscovery/freeport/pull/47) |
 
 ---
 
