@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **34 merged · 17 in review · 23 projects**
+Fixes I have sent upstream to the AI and security tools I use. **34 merged · 18 in review · 23 projects**
 
 **Merged**
 
@@ -63,7 +63,7 @@ Fixes I have sent upstream to the AI and security tools I use. **34 merged · 17
 | [sarif](https://github.com/projectdiscovery/sarif) | SARIF reports no longer claim the scanned code lives in the scanner's own repository | [#11](https://github.com/projectdiscovery/sarif/pull/11) |
 | [interactsh-web](https://github.com/projectdiscovery/interactsh-web) | The web client generates payload IDs that interactsh-server 1.4 accepts, so hits show up again, also for browsers that kept an old ID | [#262](https://github.com/projectdiscovery/interactsh-web/pull/262) · [#264](https://github.com/projectdiscovery/interactsh-web/pull/264) |
 | [collaborator](https://github.com/projectdiscovery/collaborator) | Dependabot updates target the branch that exists, so they start arriving | [#22](https://github.com/projectdiscovery/collaborator/pull/22) |
-| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts, and Trivy findings keep their CVSSv3 data next to CVSSv4 | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) · [#17361](https://github.com/DefectDojo/django-DefectDojo/pull/17361) |
 | [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names, and pip option lines in requirements.txt are no longer reported as errors | [#5826](https://github.com/anchore/syft/pull/5826) · [#5828](https://github.com/anchore/syft/pull/5828) |
 | [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
 | [naabu](https://github.com/projectdiscovery/naabu) | The cloud API key stays off other hosts on redirect | [#1966](https://github.com/projectdiscovery/naabu/pull/1966) |
