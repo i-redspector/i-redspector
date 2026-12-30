@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **40 merged · 22 in review · 26 projects**
+Fixes I have sent upstream to the AI and security tools I use. **40 merged · 24 in review · 27 projects**
 
 **Merged**
 
@@ -67,6 +67,7 @@ Fixes I have sent upstream to the AI and security tools I use. **40 merged · 22
 | [freeport](https://github.com/projectdiscovery/freeport) | Free ports can be found on a network interface and on IPv6 addresses | [#47](https://github.com/projectdiscovery/freeport/pull/47) |
 | [useragent](https://github.com/projectdiscovery/useragent) | The safari filter picks Safari user agents again | [#287](https://github.com/projectdiscovery/useragent/pull/287) |
 | [hmap](https://github.com/projectdiscovery/hmap) | The hybrid map scans each key once, with its current value | [#260](https://github.com/projectdiscovery/hmap/pull/260) |
+| [trivy-checks](https://github.com/aquasecurity/trivy-checks) | The Dockerfile checks catch port 22 in every form docker build accepts, and judge each apt-get install on its own `-y` | [#740](https://github.com/aquasecurity/trivy-checks/pull/740), [#741](https://github.com/aquasecurity/trivy-checks/pull/741) |
 
 ---
 
