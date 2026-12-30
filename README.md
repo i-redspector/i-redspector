@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **37 merged · 21 in review · 26 projects**
+Fixes I have sent upstream to the AI and security tools I use. **38 merged · 20 in review · 26 projects**
 
 **Merged**
 
@@ -50,6 +50,7 @@ Fixes I have sent upstream to the AI and security tools I use. **37 merged · 21
 | [utils](https://github.com/projectdiscovery/utils) | `http://intranet/` style hosts and `HTTPS://` links parse correctly, the cloud API key stays off other hosts on redirect, a single IPv6 address is a /128 instead of a /64, and `IndexAny` and `Truncate` return the right result | [#907](https://github.com/projectdiscovery/utils/pull/907) · [#908](https://github.com/projectdiscovery/utils/pull/908) · [#909](https://github.com/projectdiscovery/utils/pull/909) · [#910](https://github.com/projectdiscovery/utils/pull/910) · [#911](https://github.com/projectdiscovery/utils/pull/911) · [#905](https://github.com/projectdiscovery/utils/pull/905) |
 | [mapcidr](https://github.com/projectdiscovery/mapcidr) | `-mi` now filters the output of `-c`, `-s`, `-si` and `-a` too, as `-fi` already did | [#978](https://github.com/projectdiscovery/mapcidr/pull/978) |
 | [proxify](https://github.com/projectdiscovery/proxify) | Match-replace rules rewrite chunked request and response bodies whole instead of cutting them short | [#936](https://github.com/projectdiscovery/proxify/pull/936) |
+| [naabu](https://github.com/projectdiscovery/naabu) | The cloud API key stays off other hosts on redirect | [#1966](https://github.com/projectdiscovery/naabu/pull/1966) |
 
 **In review**
 
@@ -65,7 +66,6 @@ Fixes I have sent upstream to the AI and security tools I use. **37 merged · 21
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts, Trivy findings keep their CVSSv3 data next to CVSSv4, and Aqua scores on a band edge get the right severity | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) · [#17361](https://github.com/DefectDojo/django-DefectDojo/pull/17361) · [#17362](https://github.com/DefectDojo/django-DefectDojo/pull/17362) |
 | [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names, pip option lines in requirements.txt are no longer reported as errors, and URL fragments like #egg= are kept | [#5826](https://github.com/anchore/syft/pull/5826) · [#5828](https://github.com/anchore/syft/pull/5828) · [#5829](https://github.com/anchore/syft/pull/5829) |
 | [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
-| [naabu](https://github.com/projectdiscovery/naabu) | The cloud API key stays off other hosts on redirect | [#1966](https://github.com/projectdiscovery/naabu/pull/1966) |
 | [freeport](https://github.com/projectdiscovery/freeport) | Free ports can be found on a network interface and on IPv6 addresses | [#47](https://github.com/projectdiscovery/freeport/pull/47) |
 | [useragent](https://github.com/projectdiscovery/useragent) | The safari filter picks Safari user agents again | [#287](https://github.com/projectdiscovery/useragent/pull/287) |
 | [hmap](https://github.com/projectdiscovery/hmap) | The hybrid map scans each key once, with its current value | [#260](https://github.com/projectdiscovery/hmap/pull/260) |
