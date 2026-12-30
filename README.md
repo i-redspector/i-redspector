@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **38 merged · 22 in review · 26 projects**
+Fixes I have sent upstream to the AI and security tools I use. **38 merged · 23 in review · 26 projects**
 
 **Merged**
 
@@ -64,7 +64,7 @@ Fixes I have sent upstream to the AI and security tools I use. **38 merged · 22
 | [interactsh-web](https://github.com/projectdiscovery/interactsh-web) | The web client generates payload IDs that interactsh-server 1.4 accepts, so hits show up again, also for browsers that kept an old ID | [#262](https://github.com/projectdiscovery/interactsh-web/pull/262) · [#264](https://github.com/projectdiscovery/interactsh-web/pull/264) |
 | [collaborator](https://github.com/projectdiscovery/collaborator) | Dependabot updates target the branch that exists, so they start arriving | [#22](https://github.com/projectdiscovery/collaborator/pull/22) |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts, Trivy findings keep their CVSSv3 data next to CVSSv4, Aqua scores on a band edge get the right severity, and OSS Index findings keep a valid CVSS vector | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) · [#17361](https://github.com/DefectDojo/django-DefectDojo/pull/17361) · [#17362](https://github.com/DefectDojo/django-DefectDojo/pull/17362) · [#17400](https://github.com/DefectDojo/django-DefectDojo/pull/17400) |
-| [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names, pip option lines in requirements.txt are no longer reported as errors, URL fragments like #egg= are kept, and bun.lock git and tarball packages get their right name | [#5826](https://github.com/anchore/syft/pull/5826) · [#5828](https://github.com/anchore/syft/pull/5828) · [#5829](https://github.com/anchore/syft/pull/5829) · [#5833](https://github.com/anchore/syft/pull/5833) |
+| [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names, pip option lines in requirements.txt are no longer reported as errors, URL fragments like #egg= are kept, and bun.lock and pnpm-lock.yaml git and tarball packages get their right name | [#5826](https://github.com/anchore/syft/pull/5826) · [#5828](https://github.com/anchore/syft/pull/5828) · [#5829](https://github.com/anchore/syft/pull/5829) · [#5833](https://github.com/anchore/syft/pull/5833) · [#5834](https://github.com/anchore/syft/pull/5834) |
 | [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
 | [freeport](https://github.com/projectdiscovery/freeport) | Free ports can be found on a network interface and on IPv6 addresses | [#47](https://github.com/projectdiscovery/freeport/pull/47) |
 | [useragent](https://github.com/projectdiscovery/useragent) | The safari filter picks Safari user agents again | [#287](https://github.com/projectdiscovery/useragent/pull/287) |
