@@ -29,7 +29,7 @@
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **42 merged · 23 in review · 27 projects**
+Fixes I have sent upstream to the AI and security tools I use. **42 merged · 26 in review · 27 projects**
 
 **Merged**
 
@@ -62,13 +62,13 @@ Fixes I have sent upstream to the AI and security tools I use. **42 merged · 23
 | [sarif](https://github.com/projectdiscovery/sarif) | SARIF reports no longer claim the scanned code lives in the scanner's own repository | [#11](https://github.com/projectdiscovery/sarif/pull/11) |
 | [interactsh-web](https://github.com/projectdiscovery/interactsh-web) | The web client generates payload IDs that interactsh-server 1.4 accepts, so hits show up again, also for browsers that kept an old ID | [#262](https://github.com/projectdiscovery/interactsh-web/pull/262) · [#264](https://github.com/projectdiscovery/interactsh-web/pull/264) |
 | [collaborator](https://github.com/projectdiscovery/collaborator) | Dependabot updates target the branch that exists, so they start arriving | [#22](https://github.com/projectdiscovery/collaborator/pull/22) |
-| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts, Trivy findings keep their CVSSv3 data next to CVSSv4, and Aqua scores on a band edge get the right severity | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) · [#17361](https://github.com/DefectDojo/django-DefectDojo/pull/17361) · [#17362](https://github.com/DefectDojo/django-DefectDojo/pull/17362) |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Trivy Operator findings stay matched across Kubernetes ReplicaSet rollouts, Trivy findings keep their CVSSv3 data next to CVSSv4, Aqua scores on a band edge get the right severity, and GitLab reports with CWE-79 style values import | [#17172](https://github.com/DefectDojo/django-DefectDojo/pull/17172) · [#17361](https://github.com/DefectDojo/django-DefectDojo/pull/17361) · [#17362](https://github.com/DefectDojo/django-DefectDojo/pull/17362) · [#17433](https://github.com/DefectDojo/django-DefectDojo/pull/17433) |
 | [syft](https://github.com/anchore/syft) | RPM files signed with SHA-512 keep their signature algorithm names, pip option lines in requirements.txt are no longer reported as errors, URL fragments like #egg= are kept, and bun.lock and pnpm-lock.yaml git and tarball packages get their right name | [#5826](https://github.com/anchore/syft/pull/5826) · [#5828](https://github.com/anchore/syft/pull/5828) · [#5829](https://github.com/anchore/syft/pull/5829) · [#5833](https://github.com/anchore/syft/pull/5833) · [#5834](https://github.com/anchore/syft/pull/5834) |
 | [go-rpmdb](https://github.com/anchore/go-rpmdb) | Installed RPM packages signed with SHA-512 or EdDSA keep their signature algorithm names | [#54](https://github.com/anchore/go-rpmdb/pull/54) |
 | [freeport](https://github.com/projectdiscovery/freeport) | Free ports can be found on a network interface and on IPv6 addresses | [#47](https://github.com/projectdiscovery/freeport/pull/47) |
 | [useragent](https://github.com/projectdiscovery/useragent) | The safari filter picks Safari user agents again | [#287](https://github.com/projectdiscovery/useragent/pull/287) |
 | [hmap](https://github.com/projectdiscovery/hmap) | The hybrid map scans each key once, with its current value | [#260](https://github.com/projectdiscovery/hmap/pull/260) |
-| [trivy-checks](https://github.com/aquasecurity/trivy-checks) | The Dockerfile checks catch port 22 in every form docker build accepts, and judge each apt-get install on its own `-y` and `--no-install-recommends` | [#740](https://github.com/aquasecurity/trivy-checks/pull/740), [#741](https://github.com/aquasecurity/trivy-checks/pull/741), [#745](https://github.com/aquasecurity/trivy-checks/pull/745) |
+| [trivy-checks](https://github.com/aquasecurity/trivy-checks) | The Dockerfile checks catch port 22 in every form docker build accepts, and judge each apt-get, dnf and zypper command on its own | [#740](https://github.com/aquasecurity/trivy-checks/pull/740), [#741](https://github.com/aquasecurity/trivy-checks/pull/741), [#745](https://github.com/aquasecurity/trivy-checks/pull/745), [#747](https://github.com/aquasecurity/trivy-checks/pull/747), [#748](https://github.com/aquasecurity/trivy-checks/pull/748) |
 
 ---
 
