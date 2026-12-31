@@ -27,6 +27,19 @@
 
 ---
 
+### Side projects
+
+Built from scratch in Go to learn how each one works.
+
+| Project | What it is |
+| --- | --- |
+| [**tunstack**](https://github.com/i-redspector/tunstack) | TCP/IP stack that runs in user space; `net/http` works on it unchanged |
+| [**cellblock**](https://github.com/i-redspector/cellblock) | Small container runtime for Linux, like `docker run` but without a daemon |
+| [**neargraph**](https://github.com/i-redspector/neargraph) | Vector database with its own index, log and file format |
+| [**piecework**](https://github.com/i-redspector/piecework) | BitTorrent client with magnet links, DHT and uTP |
+
+---
+
 ### Open source
 
 Fixes I have sent upstream to the AI and security tools I use. **42 merged · 26 in review · 27 projects**
