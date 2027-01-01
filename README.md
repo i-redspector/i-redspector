@@ -42,7 +42,7 @@ Built from scratch in Go to learn how each one works.
 
 ### Open source
 
-Fixes I have sent upstream to the AI and security tools I use. **42 merged · 26 in review · 27 projects**
+Fixes I have sent upstream to the AI and security tools I use. **42 merged · 27 in review · 28 projects**
 
 **Merged**
 
@@ -82,6 +82,7 @@ Fixes I have sent upstream to the AI and security tools I use. **42 merged · 26
 | [useragent](https://github.com/projectdiscovery/useragent) | The safari filter picks Safari user agents again | [#287](https://github.com/projectdiscovery/useragent/pull/287) |
 | [hmap](https://github.com/projectdiscovery/hmap) | The hybrid map scans each key once, with its current value | [#260](https://github.com/projectdiscovery/hmap/pull/260) |
 | [trivy-checks](https://github.com/aquasecurity/trivy-checks) | The Dockerfile checks catch port 22 in every form docker build accepts, and judge each apt-get, dnf and zypper command on its own | [#740](https://github.com/aquasecurity/trivy-checks/pull/740), [#741](https://github.com/aquasecurity/trivy-checks/pull/741), [#745](https://github.com/aquasecurity/trivy-checks/pull/745), [#747](https://github.com/aquasecurity/trivy-checks/pull/747), [#748](https://github.com/aquasecurity/trivy-checks/pull/748) |
+| [sbomqs](https://github.com/interlynk-io/sbomqs) | Valid SWHID and SHA-256 OmniBOR ids are no longer dropped from the SBOM quality score | [#851](https://github.com/interlynk-io/sbomqs/pull/851) |
 
 ---
 
